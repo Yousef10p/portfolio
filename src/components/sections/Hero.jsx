@@ -46,17 +46,19 @@ export default function Hero() {
         </motion.div>
 
         <motion.p {...rise(0.4)} className="c-secondary" style={{fontSize:14,lineHeight:1.7,maxWidth:420}}>
-          Fresh Computer Science graduate passionate about <span className="c-accent">Software Development & Artificial Intelligence</span>,
+          Fresh First Honors graduate in Computer Science, passionate about <span className="c-accent">Software Development & Artificial Intelligence</span>,
           building practical applications, tackling complex challenges, and continuously expanding my knowledge through hands-on projects and learning.
         </motion.p>
 
-        <motion.div {...rise(0.5)} className="flex flex-wrap items-center justify-center gap-3">
-          {/* <a href={me.cvFile} download
-            className="flex items-center gap-2 px-5 py-2.5 rounded-lg font-semibold text-sm"
-            style={{background:'var(--text-accent)',color:'var(--bg-base)',textDecoration:'none'}}>
-            <FiDownload size={14}/> Download CV
-          </a> */}
-        </motion.div>
+        {me.cvFile && (
+          <motion.div {...rise(0.5)} className="flex flex-wrap items-center justify-center gap-3">
+            <a href={me.cvFile} download
+              className="flex items-center font-semibold text-sm"
+              style={{background:'var(--text-accent)',color:'var(--bg-base)',textDecoration:'none',padding:'3px 10px',borderRadius:12,gap:8,display:'flex',alignItems:'center'}}>
+              <FiDownload size={14}/> Download CV
+            </a>
+          </motion.div>
+        )}
 
         <motion.div {...rise(0.55)} className="flex items-center gap-3">
           {[

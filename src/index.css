@@ -24,9 +24,9 @@ html { scroll-behavior: smooth; }
 
   /* Text */
   --text-primary:   #f1f5f9;
-  --text-secondary: #979797;
-  --text-muted:     #475569;
-  --text-faint:     #334155;
+  --text-secondary: #faf9f9;
+  --text-muted:     #a5a6a7;
+  --text-faint:     #e6e6e6;
   --text-accent:    #38bdf8;
   --text-accent2:   #818cf8;
   --text-light:     #cbd5e1;
@@ -136,7 +136,7 @@ body {
 
 .about-cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 12px;
   margin-bottom: 32px;
 }

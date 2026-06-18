@@ -30,6 +30,7 @@ export default function About() {
               }
               <div className="c-muted font-mono" style={{fontSize:11,marginBottom:4}}>{c.label}</div>
               <div className="c-white" style={{fontSize:12,fontWeight:600}}>{c.value}</div>
+              {c.sub && <div className="c-muted" style={{fontSize:10,marginTop:2}}>{c.sub}</div>}
             </motion.div>
           ))}
         </div>

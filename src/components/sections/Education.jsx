@@ -51,6 +51,15 @@ export default function Education() {
                 </div>
               )}
 
+              {edu.honors && (
+                <div style={{display:'flex',alignItems:'center',gap:8,marginTop:10,
+                  background:'rgba(56,189,248,0.05)',border:'1px solid rgba(56,189,248,0.15)',
+                  borderRadius:8,padding:'8px 12px'}}>
+                  <span style={{fontSize:14}}>{edu.honors.icon}</span>
+                  <span className="c-accent" style={{fontSize:11,fontWeight:600}}>{edu.honors.text}</span>
+                </div>
+              )}
+
               {edu.points && (
                 <div style={{display:'flex',flexDirection:'column',gap:8}}>
                   {edu.points.map((p,i)=>(
