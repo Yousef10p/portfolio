@@ -20,7 +20,7 @@ export const me = {
   photo:    "/portfolio/images/photo.png",
 
   // Drop your CV in /public/ and set the path below:
-  cvFile: "/portfolio/cv.pdf",
+  cvFile: "/portfolio/Resume.pdf",
 };
 
 

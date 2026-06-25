@@ -1,0 +1,168 @@
+{
+  "personal": {
+    "name": "Yousef",
+    "fullName": "Yousef Alogiley",
+    "role": "Computer Science Graduate",
+    "bio": "Fresh First Honors Computer Science graduate passionate about Software Development and Artificial Intelligence. I enjoy building practical applications, tackling complex challenges, and continuously expanding my knowledge through hands-on projects and learning.",
+    "email": "yousef.alogiley@gmail.com",
+    "phone": "+966 55 315 4794",
+    "linkedin": "https://www.linkedin.com/in/yousef-alogiely-29389b283/",
+    "github": "https://github.com/Yousef10p",
+    "cv": "/portfolio/cv.pdf",
+    "photo": "/portfolio/images/photo.png"
+  },
+
+  "education": [
+    {
+      "institution": "Qassim University",
+      "degree": "Bachelor's Degree in Computer Science",
+      "period": "2022 – 2026",
+      "gpa": "4.97 / 5.00",
+      "honors": "First Honors (مرتبة الشرف الأولى)",
+      "badge": "First Honors"
+    },
+    {
+      "institution": "Oxford Intensive AI Summer Program",
+      "degree": "Artificial Intelligence — Intensive Training",
+      "period": "2026",
+      "badge": "Current",
+      "highlights": [
+        "Intensive AI & ML training program.",
+        "Practical projects and workshops.",
+        "Hands-on AI applications."
+      ]
+    }
+  ],
+
+  "experience": [
+    {
+      "title": "Oxford Intensive AI Program",
+      "role": "AI Program Participant",
+      "type": "Program",
+      "year": "2026",
+      "points": [
+        "Participated in an intensive AI training program at Oxford University.",
+        "Worked on hands-on AI and Machine Learning projects with real-world applications.",
+        "Applied AI concepts including neural networks, NLP, computer vision, and Generative AI.",
+        "Developed problem-solving and analytical thinking skills.",
+        "Collaborated on team-based technical AI-focused projects."
+      ]
+    },
+    {
+      "title": "KAUST (King Abdullah University of Science and Technology)",
+      "role": "AI Intern",
+      "type": "Internship",
+      "year": "2025/2026",
+      "points": [
+        "Successfully completed a comprehensive AI program structured in three phases: Mathematical Foundations, Machine Learning, and Advanced Computer Vision.",
+        "Strengthened analytical and quantitative skills through intensive training in statistics, probability, linear algebra, and optimization concepts.",
+        "Designed and evaluated Machine Learning models on real-world datasets, gaining practical experience in the end-to-end ML workflow.",
+        "Built Computer Vision applications using modern deep learning approaches, including image processing, classification, and model deployment concepts."
+      ]
+    }
+  ],
+
+  "skills": {
+    "languages": ["Python", "JavaScript", "SQL", "C#", "Java", "C++"],
+    "ai_and_data": [
+      "Machine Learning",
+      "Deep Learning",
+      "Generative AI",
+      "Agentic AI",
+      "Data Analysis",
+      "Prompt Engineering"
+    ],
+    "frameworks_and_tools": [
+      "LangChain",
+      "PyTorch",
+      "TensorFlow/Keras",
+      "Hugging Face",
+      "NumPy / Pandas",
+      "Scikit-Learn"
+    ]
+  },
+
+  "interests": [
+    "Software Development",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Analysis",
+    "Generative AI"
+  ],
+
+  "projects": [
+    {
+      "title": "DDPM Face Generation From Scratch",
+      "description": "Built a Denoising Diffusion Probabilistic Model (DDPM) from scratch using PyTorch to generate human faces. Implemented the complete diffusion pipeline, including the noise schedule, U-Net architecture, training loop, and reverse sampling process without using pre-trained models or diffusion frameworks.",
+      "tech": ["Python", "PyTorch", "Computer Vision", "Deep Learning", "DDPM"],
+      "category": "AI",
+      "github": "https://github.com/Yousef10p/Diffusion-Model",
+      "demo": "https://diffusionya.streamlit.app"
+    },
+    {
+      "title": "GAN Face Generation",
+      "description": "Developed a Generative Adversarial Network (GAN) from scratch using PyTorch to generate realistic human faces. Implemented custom Generator and Discriminator models, trained on thousands of images, and deployed a live web application for interactive face generation.",
+      "tech": ["Python", "PyTorch", "Generative AI", "GAN", "Computer Vision"],
+      "category": "AI",
+      "github": "https://github.com/Yousef10p/GAN-CGAN",
+      "demo": "https://gan-cgan-ya.streamlit.app"
+    },
+    {
+      "title": "Shemagh Compliance Detection",
+      "description": "Built an AI-powered compliance monitoring system using YOLO and custom post-processing logic to determine whether individuals are wearing a Shemagh. Implemented object detection, spatial reasoning, and coverage-based validation to improve classification accuracy in real-world scenarios.",
+      "tech": ["Python", "YOLO", "PyTorch", "OpenCV", "NumPy"],
+      "category": "AI",
+      "github": "https://github.com/Yousef10p/Dal-Shemagh-Challenge",
+      "demo": null
+    },
+    {
+      "title": "DreamTales",
+      "description": "Built a multi-modal Generative AI application that transforms user prompts into complete storytelling experiences. Integrated language models, AI-generated imagery, and audio narration to create interactive stories that users can read, watch, and listen to in real time.",
+      "tech": ["Python", "Generative AI", "LLMs", "Text-to-Speech", "Hugging Face"],
+      "category": "Generative AI",
+      "github": "https://github.com/Yousef10p/DreamTales",
+      "demo": "https://huggingface.co/spaces/US10F/DreamTales"
+    },
+    {
+      "title": "AuraChat",
+      "description": "Built a real-time full-stack chat platform featuring secure user authentication, instant messaging, image sharing, notifications, profile management, and online status tracking. Leveraged WebSockets with Flask-SocketIO to enable low-latency communication and a modern messaging experience.",
+      "tech": ["Flask", "Python", "Flask-SocketIO", "SQLite", "JavaScript"],
+      "category": "Software Development",
+      "github": "https://github.com/Yousef10p/AuraChat",
+      "demo": null
+    },
+    {
+      "title": "Snake AI — Deep Q-Learning",
+      "description": "Developed an AI-powered Snake game where a Deep Q-Network (DQN) agent learns to play autonomously through reinforcement learning. Implemented experience replay, epsilon-greedy exploration with decay, checkpoint saving and resuming, and live training visualization.",
+      "tech": ["Python", "PyTorch", "Pygame", "NumPy", "Matplotlib"],
+      "category": "AI",
+      "github": "https://github.com/Yousef10p/Snake-Game-DQN",
+      "demo": null
+    },
+    {
+      "title": "WATHEEQ",
+      "description": "Graduation project focused on automating cybersecurity compliance auditing using AI and Retrieval-Augmented Generation (RAG). Developed an intelligent platform that evaluates enterprise policies against regulatory frameworks such as NCA, SAMA, and ECC through hybrid retrieval, advanced reasoning, and automated compliance analysis. Designed a scalable Map–Reduce architecture capable of processing large documents, generating traceable audit reports, compliance scores, violation detection, and actionable recommendations.",
+      "tech": ["Python", "LangChain", "OpenAI GPT-4o", "FAISS", "BM25", "RAG", "FastAPI"],
+      "category": "AI",
+      "github": "https://github.com/Yousef10p/WATHEEQ",
+      "demo": "https://watheeq.fuzte.com/",
+      "note": "Graduation project"
+    },
+    {
+      "title": "Naqa - Prayer Times App",
+      "description": "Developed a React-based prayer times application that provides accurate daily prayer schedules, sunrise, midnight, and the last third of the night based on the user's location. Implemented real-time countdowns for upcoming prayer events, elapsed-time tracking for recent prayers, and a collection of Islamic supplications and adhkar.",
+      "tech": ["React", "JavaScript", "REST API", "Bootstrap", "CSS", "Boxicons"],
+      "category": "Software Development",
+      "github": "https://github.com/Yousef10p/Naqa",
+      "demo": "https://yousef10p.github.io/Naqa/"
+    },
+    {
+      "title": "PneumoScan",
+      "description": "Developed a deep learning model for pneumonia detection from chest X-ray images using EfficientNetB3. Leveraged transfer learning with ImageNet-pretrained weights and fine-tuned the network on a pneumonia dataset to perform binary classification between Normal and Pneumonia cases. Built an interactive Streamlit application for uploading X-ray images and receiving predictions with confidence scores.",
+      "tech": ["Python", "TensorFlow", "Keras", "EfficientNetB3", "Streamlit", "Deep Learning"],
+      "category": "AI",
+      "github": "https://github.com/Yousef10p/PneumoNet/tree/main",
+      "demo": "https://pneumonet-yousefalogiely.streamlit.app/"
+    }
+  ]
+}
